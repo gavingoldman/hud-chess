@@ -133,7 +133,7 @@ under MemoMind's own terms.
 
 ## Credits
 
-By Gavin Goldman, built with help from Claude (Anthropic). Built on MemoMind's
+By Gavin Goldman. Built on MemoMind's
 GlassSDK. HUD Chess is an independent project and isn't affiliated with or
 endorsed by MemoMind.
 
